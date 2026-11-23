@@ -13,6 +13,7 @@ toc:
   - navgroup:
       id: learn
       topics:
+      - hpcs-eom-eos.md
       - getting-started.md
       - about.md
       - locations.md

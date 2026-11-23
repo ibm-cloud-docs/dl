@@ -7,6 +7,10 @@
   "section_topics": {
     "links": [
       {
+        "title": "Action required: HPCS end of service for Direct Link keys and migration to Secrets Manager",
+        "href": "/docs/dl?topic=dl-hpcs-eom-eos"
+      },
+      {
         "title": "About IBM Cloud Direct Link",
         "href": "/docs/dl?topic=dl-dl-about"
       },
