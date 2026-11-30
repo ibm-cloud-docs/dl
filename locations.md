@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-11-30"
 
 keywords: direct link
 
@@ -61,7 +61,7 @@ The following table lists {{site.data.keyword.dl_short}} Connect service provide
 | PacketFabric | **Americas**: Dallas 4, Washington DC 2, San Jose 2 | |
 | SES Networks | **Americas**: Washington DC 2 | | |
 | SoftBank | **APAC**: Tokyo 4 | |
-| Tata Communications | **Americas**: San Jose 3, Washington DC 2  \n **APAC**: Chennai 1, Chennai 3, Hong Kong 1, Mumbai 1, Singapore 1, Tokyo 1  \n **EU**: Frankfurt 3, London 1 | | |
+| Tata Communications | **Americas**: San Jose 3, Washington DC 2  \n **APAC**: Chennai 1, Chennai 3, Hong Kong 1, Mumbai 1, Singapore 1, Tokyo 1  \n **EU**: Frankfurt 3, London 1 | ![Checkmark icon](../icons/checkmark-icon.svg) |
 | Telia | **Americas**: Dallas 3, Washington DC 2 | | |
 | Tokai | **APAC**: Osaka 1, Tokyo 3 | |
 | Verizon SCI | **Americas**: Dallas 3, San Jose 2, Washington DC 2  \n **EU**: Amsterdam 2, Frankfurt 1 | |

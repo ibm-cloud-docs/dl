@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-13"
+lastupdated: "2026-11-30"
 
 keywords: faqs
 
@@ -241,7 +241,11 @@ Yes, you can change billing options after a direct link is provisioned, regardle
 
 The fees for {{site.data.keyword.dl_short}} cover the cost of service termination on the {{site.data.keyword.cloud_notm}} infrastructure.
 
-Infrastructure services are billed in advance and begin upon acceptance of a client’s order. However, due to the nature of {{site.data.keyword.dl_full_notm}}, the {{site.data.keyword.dl_short}} service billing begins when a BGP session is established with {{site.data.keyword.cloud_notm}}, or 30 days after the order is submitted.
+Infrastructure services are billed in advance and begin upon acceptance of a client's order. However, due to the nature of IBM Cloud Direct Link, the Direct Link service billing:
+
+* For a Dedicated gateway: begins when a BGP session is established with IBM Cloud, or 30 days after the order is submitted.
+
+* For a Connect gateway: begins when the gateway status is `Provisioned`.
 
 Billing stops after (1) you request a circuit to be deleted, and (2) the provider has de-provisioned the circuit.
 
