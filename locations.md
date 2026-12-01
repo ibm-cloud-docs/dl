@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-01"
 
 keywords: direct link
 
@@ -61,7 +61,7 @@ The following table lists {{site.data.keyword.dl_short}} Connect service provide
 | PacketFabric | **Americas**: Dallas 4, Washington DC 2, San Jose 2 | |
 | SES Networks | **Americas**: Washington DC 2 | | |
 | SoftBank | **APAC**: Tokyo 4 | |
-| Tata Communications | **Americas**: San Jose 3, Washington DC 2  \n **APAC**: Chennai 1, Chennai 3, Hong Kong 1, Mumbai 1, Singapore 1, Tokyo 1  \n **EU**: Frankfurt 3, London 1 | ![Checkmark icon](../icons/checkmark-icon.svg) |
+| Tata communications | **Americas**: San Jose 3, Washington DC 2  \n **APAC**: Chennai 1, Chennai 3, Hong Kong 1, Mumbai 1, Singapore 1, Tokyo 1  \n **EU**: Frankfurt 3, London 1 | ![Checkmark icon](../icons/checkmark-icon.svg) |
 | Telia | **Americas**: Dallas 3, Washington DC 2 | | |
 | Tokai | **APAC**: Osaka 1, Tokyo 3 | |
 | Verizon SCI | **Americas**: Dallas 3, San Jose 2, Washington DC 2  \n **EU**: Amsterdam 2, Frankfurt 1 | |
@@ -77,8 +77,8 @@ The following table lists {{site.data.keyword.dl_short}} Connect service provide
 | Location | Providers |
 |----|----|
 | Amsterdam 2 | BlueFringe  \n  Colt  \n Epsilon  \n Equinix  \n Intercloud  \n Megaport  \n nextGen GNPP  \n Verizon SCI |
-| Chennai 1 | Airtel  \n BlueFringe  \n Megaport  \n Tata Communications |
-| Chennai 3 | Tata Communications |
+| Chennai 1 | Airtel  \n BlueFringe  \n Megaport  \n Tata communications |
+| Chennai 3 | Tata communications |
 | Chennai 4 | Airtel |
 | Chicago 1 | Cologix  \n Console Connect  \n Equinix  \n Megaport |
 | Dallas 3 |  AT&T Cloud Gateway  \n AT&T NetBond for Cloud  \n Axtel  \n BlueFringe  \n Console Connect  \n Equinix  \n Level3  \n Lumen  \n Neutrona  \n Orange Business Systems  \n Telia  \n  Verizon SCI  \n Zayo |
@@ -89,12 +89,12 @@ The following table lists {{site.data.keyword.dl_short}} Connect service provide
 | Dallas 13 | CyrusOne  \n IBM Power Virtual Server |
 | Denver 1 | Coresite |
 | Frankfurt 1 | AT&T NetBond for Cloud  \n British Telecom  \n Colt  \n DE-CIX  \n  Digital Realty Service Fabric  \n Epsilon  \n EU Networks  \n Intercloud  \n Lumen  \n Megaport  \n Verizon SCI  \n Vodafone |
-| Frankfurt 3 | BlueFringe  \n British Telecom  \n China Unicom  \n Colt  \n DE-CIX \n Equinix  \n Intercloud  \n nextGen GNPP  \n Tata Communications  \n Vodafone |
+| Frankfurt 3 | BlueFringe  \n British Telecom  \n China Unicom  \n Colt  \n DE-CIX \n Equinix  \n Intercloud  \n nextGen GNPP  \n Tata communications  \n Vodafone |
 | Frankfurt 4 | DE-CIX  \n IBM Power Virtual Server |
 | Frankfurt 5 | DE-CIX  \n IBM Power Virtual Server |
-| Hong Kong 1 | Console Connect  \n Chief Telecom  \n Epsilon  \n Tata Communications |
+| Hong Kong 1 | Console Connect  \n Chief Telecom  \n Epsilon  \n Tata communications |
 | Hong Kong 3 | Chief Telecom  \n China Unicom  \n Colt  \n Equinix \n Megaport  \n Zenlayer |
-| London 1 | AT&T NetBond for Cloud  \n British Telecom  \n Colt \n Console Connect  \n Equinix  \n IX Reach  \n nextGen GNPP  \n Tata  \n Vodafone |
+| London 1 | AT&T NetBond for Cloud  \n British Telecom  \n Colt \n Console Connect  \n Equinix  \n IX Reach  \n nextGen GNPP  \n Tata communications  \n Vodafone |
 | London 3 | British Telecom  \n Colt  \n Equinix  \n IX Reach  \n Lumen  \n Megaport  \n nextGen GNPP  \n Orange Business Services  \n Vodafone |
 | London 4 | IBM Power Virtual Server  \n nextGen GNPP  |
 | London 6 | IBM Power Virtual Server |
@@ -106,7 +106,7 @@ The following table lists {{site.data.keyword.dl_short}} Connect service provide
 | Milan 2 | Equinix |
 | Montreal 1 | Equinix |
 | Montreal 2 | Cologix  \n Megaport |
-| Mumbai 1 | Equinix  \n Megaport  \n Tata Communications |
+| Mumbai 1 | Equinix  \n Megaport  \n Tata communications |
 | Mumbai 4 | Airtel |
 | New York 2 | Equinix |
 | Osaka 1 | AT Tokyo  \n BBIX  \n Console Connect  \n Equinix  \n Megaport  \n Tokai |
@@ -114,19 +114,19 @@ The following table lists {{site.data.keyword.dl_short}} Connect service provide
 | Paris 2 | Colt  \n Equinix  \n Lumen  \n Megaport  \n Orange Business Services |
 | Paris 3 | Colt  \n Equinix |
 | San Jose 2 | AT&T NetBond for Cloud (no diversity, on same XCR) \n China Unicom  \n Colt  \n Console Connect  \n Equinix  \n Lumen  \n Megaport  \n PacketFabric  \n Verizon SCI |
-| San Jose 3 | Tata Communications |
+| San Jose 3 | Tata communications |
 | São Paulo 1 | Ascenty, a Digital Realty Company  \n British Telecom  \n IBM Power Virtual Server |
 | São Paulo 2 | Ascenty, a Digital Realty Company  \n  Equinix  \n Level3  \n Neutrona |
 | São Paulo 5 | Ascenty, a Digital Realty Company |
 | Seoul 2 | KINX |
-| Singapore 1 | Digital Realty Service Fabric  \n Megaport[^singapore2]  \n Tata Communications |
+| Singapore 1 | Digital Realty Service Fabric  \n Megaport[^singapore2]  \n Tata communications |
 | Singapore 2 | Equinix |
 | Sydney 2 | Megaport |
 | Sydney 3 | NextDC |
 | Sydney 4 | IBM Power Virtual Server |
 | Sydney 5 | IBM Power Virtual Server |
 | Taipei 1 | Chief Telecom |
-| Tokyo 1 | BBIX  \n Colt  \n Console Connect  \n Equinix  \n Tata Communications  \n Zenlayer |
+| Tokyo 1 | BBIX  \n Colt  \n Console Connect  \n Equinix  \n Tata communications  \n Zenlayer |
 | Tokyo 2 | AT Tokyo  \n Megaport |
 | Tokyo 3 | BBIX  \n Colt  \n Equinix  \n Megaport  \n Tokai |
 | Tokyo 4 | IBM Power Virtual Server  \n Softbank |
@@ -134,7 +134,7 @@ The following table lists {{site.data.keyword.dl_short}} Connect service provide
 | Toronto 1 | IBM Power Virtual Server |
 | Toronto 2 | Cologix  \n Equinix  \n Lumen  \n Megaport  \n Zayo |
 | Toronto 3 | Equinix |
-| Washington DC 2 |  AT&T NetBond for Cloud  \n BlueFringe  \n Cologix  \n Colt  \n Epsilon  \n Equinix  \n IXReach  \n Lumen  \n Megaport  \n Neutrona  \n nextGen GNPP  \n PacketFabric  \n SES Networks  \n TATA Communications  \n Telia  \n Verizon SCI  \n Zayo |
+| Washington DC 2 |  AT&T NetBond for Cloud  \n BlueFringe  \n Cologix  \n Colt  \n Epsilon  \n Equinix  \n IXReach  \n Lumen  \n Megaport  \n Neutrona  \n nextGen GNPP  \n PacketFabric  \n SES Networks  \n TATA communications  \n Telia  \n Verizon SCI  \n Zayo |
 | Washington DC 3 | AT&T NetBond for Cloud |
 | Washington DC 4 | Anthem  \n Digital Realty Service Fabric  \n IBM Power Virtual Server |
 | Washington DC 5 | Coresite |
@@ -199,7 +199,7 @@ The following table provides details about the {{site.data.keyword.cloud_notm}} 
 
 |IBM Location Code | Location Type | Meet Me Room Operator | Operator Site Code |
 |-----------------|-----------------|-----------------|--------------------|
-| Chennai 1 | DC | Tata Communications | PH-01 |
+| Chennai 1 | DC | Tata communications | PH-01 |
 | Hong Kong 3 |	PoP |	Equinix |	HKG3 |
 | Melbourne 2 | PoP | NextDC | M1 |
 | Mumbai 1 | PoP | Equinix | Mumbai 1 |
