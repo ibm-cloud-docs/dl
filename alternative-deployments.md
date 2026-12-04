@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,10 +12,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Alternatives for your Direct Link Connect deployment
+# Alternative deployment options for {{site.data.keyword.dl_short}} Connect
 {: #alternatives-for-your-ibm-cloud-direct-link-deployment}
 
-Describes alternatives that you can choose for your Direct Link Connect deployments.
+Explore alternatives for {{site.data.keyword.dl_short}} Connect deployments, including redundant configurations and connections that use other cloud providers.
 {: shortdesc}
 
 The default deployments of Direct Link Connect do not include redundant configuration, although they can be deployed diversely on discrete routers.

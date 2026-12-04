@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-04-23"
+lastupdated: "2026-12-04"
 
 keywords:  VRF, direct link, virtual routing and forwarding
 
@@ -12,11 +12,13 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Virtual routing and forwarding on IBM Cloud
+# Virtual routing and forwarding (VRF) on {{site.data.keyword.cloud_notm}}
 {: #overview-of-virtual-routing-and-forwarding-vrf-on-ibm-cloud}
 
-By definition, virtual routing and forwarding (VRF) is a technology that is included in IP network routers. It is delivered as an inherent backbone service.
+Learn about virtual routing and forwarding (VRF) on {{site.data.keyword.cloud_notm}}, including connectivity options and routing considerations for VPC.
 {: shortdesc}
+
+By definition, virtual routing and forwarding (VRF) is a technology that is included in IP network routers. It is delivered as an inherent backbone service.
 
 ## Connectivity options for IBM Cloud
 {: #connectivity-options-for-ibm-cloud}

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 keywords: direct link, direct link dedicated, direct link connect
 
@@ -12,11 +12,13 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting started with IBM Cloud {{site.data.keyword.dl_short}}
+# Getting started with {{site.data.keyword.dl_short}} to connect on-premises resources
 {: #get-started-with-ibm-cloud-dl}
 
-Use {{site.data.keyword.dl_short}} to seamlessly connect your on-premises resources to your cloud resources. The speed and reliability of {{site.data.keyword.dl_short}} extends your organization’s data center network and offers more consistent, higher-throughput connectivity, keeping traffic within the IBM Cloud network.
+Learn how to use {{site.data.keyword.dl_short}} to connect your on-premises resources to your {{site.data.keyword.cloud_notm}} resources, including the Connect and Dedicated offerings.
 {: shortdesc}
+
+Use {{site.data.keyword.dl_short}} to seamlessly connect your on-premises resources to your cloud resources. The speed and reliability of {{site.data.keyword.dl_short}} extends your organization’s data center network and offers more consistent, higher-throughput connectivity, keeping traffic within the IBM Cloud network.
 
 {{site.data.keyword.dl_short}} highlights include:
 

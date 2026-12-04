@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023, 2024
-lastupdated: "2024-07-18"
+  years: 2023, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About route filtering
+# About route filtering for a direct link
 {: #filter-routes}
+
+Learn how import and export route filters control which routes a direct link learns from your on-premises network and advertises, including filter order.
+{: shortdesc}
 
 You can configure both import and export filters for a direct link.
 

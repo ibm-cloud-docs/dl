@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-05-05"
+lastupdated: "2026-12-04"
 
 keywords: direct link api change log
 
@@ -14,10 +14,10 @@ content-type: release-note
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Direct Link API change log
+# {{site.data.keyword.dl_short}} API change log
 {: #direct-link-api-changelog}
 
-Check back regularly to see what's new with {{site.data.keyword.cloud}} Direct Link API.
+Review dated changes to the {{site.data.keyword.dl_short}} API, including new and updated commands and support for Secrets Manager keys, to keep your automation current.
 {: shortdesc}
 
 ## 17 March 2026

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -13,6 +13,9 @@ subcollection: dl
 
 # Generating a direct link route report
 {: #generate-route-reports}
+
+Learn how to generate a report of all routes that a direct link and its connections know, so that you can verify expected routes by using the UI, CLI, or API.
+{: shortdesc}
 
 You can generate a report of all routes known to a direct link and its connections. This report allows you to verify the expected routes, view what virtual connections are contributing which routes to your direct link, and see next-hop address details of the routes received. If using the cross-account VPC linking feature, you can also see which prefixes or subnets are being routed through your cross-connect router.
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,10 +12,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deleting a direct link
+# Deleting a direct link gateway
 {: #delete-direct-link}
 
-IBM Cloud Direct Link gateways provide private, high-speed connections between on-premises networks or colocation facilities and IBM Cloud. Proper deletion ensures resources are cleaned up, virtual connections are detached, and billing stops. This topic explains how to remove a direct link for all major offerings: Direct Link Connect, Direct Link Dedicated, and Dedicated Hosting.
+Learn how to delete a direct link gateway for {{site.data.keyword.dl_short}} Connect, {{site.data.keyword.dl_short}} Dedicated, or Dedicated Hosting so that resources are cleaned up and billing stops.
 {: shortdesc}
 
 ## Before you begin

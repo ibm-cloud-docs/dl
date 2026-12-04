@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-12-01"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -11,10 +11,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Locations and providers
+# {{site.data.keyword.dl_short}} locations and service providers
 {: #locations}
 
-View details about the {{site.data.keyword.cloud_notm}} data centers where {{site.data.keyword.dl_short}} Dedicated and Connect offering are available.
+View the {{site.data.keyword.cloud_notm}} data centers where {{site.data.keyword.dl_short}} Dedicated and {{site.data.keyword.dl_short}} Connect are available, including service providers and locations.
+{: shortdesc}
 
 ## Direct Link Connect service providers and locations
 {: #connect-locations}

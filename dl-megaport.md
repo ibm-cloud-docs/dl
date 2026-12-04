@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-03-17"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Megaport ordering considerations
+# Ordering {{site.data.keyword.dl_short}} Connect with Megaport
 {: #megaport}
+
+Learn how to order {{site.data.keyword.dl_short}} Connect with Megaport by adding an {{site.data.keyword.cloud_notm}} connection to your Megaport Port and ordering the virtual cross connect.
+{: shortdesc}
 
 Follow these steps to order an {{site.data.keyword.dl_full}} Connect gateway with Megaport:
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-13"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -14,6 +14,9 @@ subcollection: dl
 
 # Accepting provider-created connections
 {: #accepting-provider-created-connection}
+
+Learn how to accept a {{site.data.keyword.dl_short}} connection request that a service provider created for you, and how to enable Border Gateway Protocol (BGP) MD5 authentication.
+{: shortdesc}
 
 This topic shows you how to accept provider-created connections (create, edit, delete connections) and enable BGP MD5 authentication.
 

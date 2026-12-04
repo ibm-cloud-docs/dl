@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Verizon SCI using Equinix Fabric ordering considerations
+# Ordering {{site.data.keyword.dl_short}} Connect with Verizon SCI and Equinix Fabric
 {: #verizon-sci-equinix}
+
+Learn how to create a {{site.data.keyword.dl_short}} connection with Verizon SCI and Equinix Fabric, including how to complete your order in the Equinix Cloud Exchange Fabric portal.
+{: shortdesc}
 
 Follow these steps to create a Direct Link connection with Verizon SCI and Equinix Fabric.
 

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023, 2025
-lastupdated: "2025-10-09"
+  years: 2023, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link, cologix
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Cologix ordering considerations
+# Ordering {{site.data.keyword.dl_short}} Connect from Cologix
 {: #cologix-instructions}
+
+Learn how to order {{site.data.keyword.dl_short}} Connect from Cologix by creating the connection in the Cologix portal and accepting it in the {{site.data.keyword.cloud_notm}} console.
+{: shortdesc}
 
 Follow these steps to order Direct Link Connect from Cologix:
 

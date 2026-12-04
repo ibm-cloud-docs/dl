@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-02-19"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Adding a cross-account (VPC only) connection
+# Adding a cross-account (VPC only) connection to a direct link
 {: #cross-account-virtual-connection-vpc}
+
+Learn how to request virtual connections to networks in other {{site.data.keyword.cloud_notm}} accounts for direct link gateways that are in the Provisioned state.
+{: shortdesc}
 
 You can request virtual connections to networks in other {{site.data.keyword.cloud_notm}} accounts for {{site.data.keyword.dl_short}} gateways that indicate the **Provisioned** status.
 

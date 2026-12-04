@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2024
-lastupdated: "2024-07-15"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Completion notice example
+# Example of a {{site.data.keyword.dl_short}} completion notice from a provider
 {: #completion-notice-example}
 
-Here is an example completion notice from a {{site.data.keyword.dl_short}} provider.
+Review an example completion notice from a {{site.data.keyword.dl_short}} provider, including order details, product details, and technical contact information.
 {: shortdesc}
 
 ---

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-20"
+lastupdated: "2026-12-04"
 
 keywords: direct link, planning
 
@@ -12,10 +12,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Planning for deployment
+# Planning your {{site.data.keyword.dl_short}} deployment
 {: #dl-planning-considerations}
 
-Provides general considerations for planning your Direct Link deployment.
+Review considerations for planning your {{site.data.keyword.dl_short}} deployment, including virtual connections, MACsec for Dedicated, and AS prepends with VPC connections.
 {: shortdesc}
 
 ## Planning for virtual connections

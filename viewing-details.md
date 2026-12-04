@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-02-19"
+lastupdated: "2026-12-04"
 
 keywords: direct link, macsec
 
@@ -15,7 +15,7 @@ subcollection: dl
 # Viewing the details of a direct link
 {: #viewing-details}
 
-You can view details about a specific direct link, such as the link speed, BGP status, private key name, and more.
+Learn how to view details about a specific direct link, such as the link speed, Border Gateway Protocol (BGP) status, and private key name.
 {: shortdesc}
 
 To view information about a specific direct link, follow these steps:

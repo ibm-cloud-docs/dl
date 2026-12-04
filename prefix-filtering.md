@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Filtering routes by using Transit Gateway prefix filtering
+# Filtering direct link routes by using Transit Gateway prefix filtering
 {: #prefix-filtering}
+
+Learn how to filter direct link routes by using Transit Gateway prefix filtering to control the prefixes that the transit gateway learns.
+{: shortdesc}
 
 If you use IBM Cloud Transit Gateway with Direct Link, you can filter direct link routes by using the Transit Gateway prefix filtering capability. For example, if a direct link is connected to a transit gateway, place the filters on the transit gateway/direct link connection as shown. This feature allows you to control what prefixes are learned by the transit gateway. It is also advantageous if you have dozens of on-prem prefixes, but want the VPC connection to be able to talk to only one prefix, or a select few. 
 

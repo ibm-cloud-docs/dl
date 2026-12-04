@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-10-28"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Digital Realty Service Fabric ordering considerations
+# Ordering {{site.data.keyword.dl_short}} Connect from Digital Realty Service Fabric
 {: #digital-realty}
+
+Learn how to order {{site.data.keyword.dl_short}} Connect from Digital Realty Service Fabric by creating a link in the ServiceFabric portal.
+{: shortdesc}
 
 Follow these steps to order Direct Link Connect from Digital Realty Service Fabric:
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords: direct link, known issues, limitations
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Known issues and limitations
+# Known issues and limitations for {{site.data.keyword.dl_short}}
 {: #known-limitations}
+
+Review known issues and limitations of {{site.data.keyword.dl_short}}, including Border Gateway Protocol (BGP), redundancy, and virtual routing and forwarding (VRF) requirements.
+{: shortdesc}
 
 Known limitations are as follows:
 

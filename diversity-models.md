@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2018, 2025
-lastupdated: "2025-04-21"
+  years: 2018, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,16 +12,15 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Models for diversity in {{site.data.keyword.dl_short}}
+# Models for diversity and redundancy in {{site.data.keyword.dl_short}}
 {: #models-for-diversity-and-redundancy-in-direct-link}
 
-This document presents common redundant {{site.data.keyword.dl_short}} configurations, which can help you find the model that most closely matches your needs to create the most successful {{site.data.keyword.dl_full}} deployment.
+Review common redundant {{site.data.keyword.dl_short}} configurations, including AS prepends and availability zone options, to choose the diversity model that fits your needs.
 {: shortdesc}
 
 Since customers have the responsibility for creating diversity through their border gateway protocol (BGP) schemas to generate a fully redundant configuration, the customer must provision the number of direct links as per the wanted SLA and diversity they require. The provisioned direct links must be configured with separate, cross-connect routers (XCR) to avoid single points of failure.
 
 The configurations are arranged in increasing levels of complexity and also according to the {{site.data.keyword.dl_short}} offering.
-{: shortdesc}
 
 Key:
 
@@ -33,7 +32,6 @@ Key:
 {: #dl-bgp-path-selection}
 
 If the same route prefixes are being advertised to and from IBM Cloud through the BGP session for Direct Link, BGP determines the best path. If the local preference of both paths is equal, such as in the case for Direct Link, the BGP path follows the shortest AS path. Using AS prepends, you can control which path is longest, reducing the priority. The local Autonomous System Number (ASN) on the BGP session is prepended three or more times to the matched route's AS-PATH, artificially increasing that path's length.
-{: shortdesc}
 
 The greater the repetition value, the greater the preference is affected. Using three or more AS prepends to your prefixes ensures a significant difference.
 {: important}

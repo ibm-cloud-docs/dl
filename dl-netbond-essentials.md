@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2024
-lastupdated: "2024-06-20"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# AT&T NetBond Essentials using Equinix Fabric ordering considerations
+# Ordering AT&T NetBond Essentials with Equinix Fabric
 {: #att-netbond-essentials}
+
+Learn how to create a {{site.data.keyword.dl_short}} connection for AT&T NetBond Essentials by using Equinix Fabric, including the BGP details and service key that you need to order.
+{: shortdesc}
 
 Follow these steps to create a Direct Link connection for your AT&T NetBond Essentials service provider.
 

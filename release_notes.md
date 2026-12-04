@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-13"
+lastupdated: "2026-12-04"
 
 keywords: direct link release notes
 
@@ -15,10 +15,10 @@ content-type: release-note
 {{site.data.keyword.attribute-definition-list}}
 {:release-note: data-hd-content-type='release-note'}
 
-# Release notes for Direct Link
+# Release notes for {{site.data.keyword.dl_short}}
 {: #direct-link-release-notes}
 
-Check back regularly to see what's new with {{site.data.keyword.cloud}} Direct Link.
+Check back regularly to see what's new with {{site.data.keyword.dl_short}}, including support for managing MACsec and BGP MD5 authentication keys with Secrets Manager.
 {: shortdesc}
 
 ## 5 May 2026

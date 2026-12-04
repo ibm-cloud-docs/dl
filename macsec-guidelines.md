@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-20"
+lastupdated: "2026-12-04"
 
 keywords: direct link, macsec
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Guidelines and restrictions for Direct Link Dedicated with MACsec
+# Guidelines and restrictions for {{site.data.keyword.dl_short}} Dedicated with MACsec
 {: #limitations-macsec}
+
+Review guidelines and restrictions for using MACsec with {{site.data.keyword.dl_short}} Dedicated, including key restrictions, fallback restrictions, and MACsec policy restrictions.
+{: shortdesc}
 
 MACsec for Direct Link Dedicated has the following guidelines and restrictions:
 

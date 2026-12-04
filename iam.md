@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-04"
 
 keywords: IAM access for Direct Link, permissions for Direct Link, identity and access management for Direct Link, roles for Direct Link, actions for  Direct Link, assigning access for Direct Link
 
@@ -12,11 +12,13 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing IAM access for {{site.data.keyword.dl_full_notm}}
+# Managing access to {{site.data.keyword.dl_short}} with IAM
 {: #iam}
 
-{{site.data.keyword.cloud}} Identity and Access Management (IAM) controls access to Direct Link gateways for users in your account. Every user that accesses the {{site.data.keyword.dl_short}} service in your account must be assigned an access policy with an IAM role. Review the following roles, actions, and more to help determine the best way to assign access to {{site.data.keyword.dl_short}}.
+Learn how to control access to direct link gateways by using {{site.data.keyword.cloud}} Identity and Access Management (IAM) roles and policies.
 {: shortdesc}
+
+{{site.data.keyword.cloud}} Identity and Access Management (IAM) controls access to Direct Link gateways for users in your account. Every user that accesses the {{site.data.keyword.dl_short}} service in your account must be assigned an access policy with an IAM role. Review the following roles, actions, and more to help determine the best way to assign access to {{site.data.keyword.dl_short}}.
 
 {{site.data.keyword.dl_full}} enables connectivity between customer on-premises resources to {{site.data.keyword.cloud_notm}} resources that are hosted in classic and Virtual Private Cloud (VPC) infrastructures.
 {: note}

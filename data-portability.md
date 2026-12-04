@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-04"
 
 keywords: Direct Link
 
@@ -12,11 +12,13 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding data portability for Direct Link
+# Understanding data portability for {{site.data.keyword.dl_short}}
 {: #data-portability}
 
-[Data portability](#x2113280){: term} involves a set of tools and procedures that enable customers to export the digital artifacts that are needed to implement similar workload and data processing on different service providers or on-premises software. It includes procedures for copying and storing the service customer content, including the related configuration that is used by the service to store and process the data, on the customer's own location.
+Learn about data portability for {{site.data.keyword.dl_short}}, including responsibilities, data export procedures, exported data formats, and data ownership.
 {: shortdesc}
+
+[Data portability](#x2113280){: term} involves a set of tools and procedures that enable customers to export the digital artifacts that are needed to implement similar workload and data processing on different service providers or on-premises software. It includes procedures for copying and storing the service customer content, including the related configuration that is used by the service to store and process the data, on the customer's own location.
 
 ## Responsibilities
 {: #data-portability-responsibilities}

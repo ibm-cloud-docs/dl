@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-10-05"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,10 +12,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Location comparison between Direct Link versions
+# Location comparison between {{site.data.keyword.dl_short}} versions
 {: #dl-comparison-locations}
 
-Review location support for Direct Link on Classic offerings versus Direct Link.
+Review location support for {{site.data.keyword.dl_short}} on Classic and {{site.data.keyword.dl_short}}, including Dedicated, Dedicated with MACsec, and Connect offerings.
 {: shortdesc}
 
 |**Location** | **Dedicated on Classic** | **Dedicated**| **Dedicated w/ MACsec** | **Connect on Classic** | **Connect** |

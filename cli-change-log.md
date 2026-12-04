@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2022, 2025
-lastupdated: "2025-07-21"
+  years: 2022, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link cli change log
 
@@ -14,10 +14,10 @@ content-type: release-note
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Direct Link CLI change log
+# {{site.data.keyword.dl_short}} CLI change log
 {: #direct-link-cli-change-log}
 
-Learn about recent changes, improvements, and updates for the IBM Cloud Direct Link CLI plug-in (`ibmcloud dl`). Changes to existing CLI versions are compatible with existing client applications.
+Review recent changes and updates to the {{site.data.keyword.dl_short}} CLI plug-in (`ibmcloud dl`). Changes to existing CLI versions are compatible with existing client applications.
 {: shortdesc}
 
 To learn about general updates and improvements to Direct Link offerings, see the [Release notes for Direct Link](/docs/dl?topic=dl-direct-link-release-notes).

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2025
-lastupdated: "2025-06-17"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating base64-encoded encryption keys
+# Creating base64-encoded encryption keys for MD5 and MACsec
 {: #create-encryption-keys}
+
+Learn how to base64-encode your key values on Windows, macOS, and Linux for BGP MD5 authentication and the MACsec feature.
+{: shortdesc}
 
 This section describes how to base64-encode your key value for proper key creation. This is required for MD5 authentication and if you plan to enable the MACsec feature.
 

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023, 2024
-lastupdated: "2024-06-19"
+  years: 2023, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,12 +12,12 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why is my Direct Link instance suspended?
+# Why is my direct link instance suspended?
 {: #troubleshoot-instance-suspended}
 {: troubleshoot}
 {: support}
 
-My Direct Link instance has been suspended.
+Your direct link shows a `Suspended` status. A billing issue, such as a missed payment, might cause it. Contact IBM Support to restore the instance.
 {: shortdesc}
 
 The status of my direct link indicates a `Suspended` status.

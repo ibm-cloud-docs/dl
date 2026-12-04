@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords: direct link, equinix
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Equinix ordering considerations
+# Creating an Equinix connection for {{site.data.keyword.dl_short}} Connect
 {: #equinix}
+
+Learn how to use the Equinix Fabric portal to create a connection for {{site.data.keyword.dl_short}} Connect, and then return to the {{site.data.keyword.dl_short}} page in the {{site.data.keyword.cloud_notm}} console.
+{: shortdesc}
 
 You must use the Equinix Fabric portal to create a connection for your Equinix service provider. Then, using your IBM Cloud account, return to the Direct Link page in the [IBM Cloud console](/interconnectivity/direct-link){: external} to review, accept, and finalize the creation of your direct link.
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,10 +12,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring route filters
+# Configuring route filters for a direct link
 {: #configure-route-filters}
 
-You can configure route filters by using the UI, CLI, and API.
+Learn how to configure import and export route filters for a direct link, including action, prefix, and GE and LE lengths, by using the UI, CLI, or API.
 {: shortdesc}
 
 ## Before you begin

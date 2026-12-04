@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,10 +12,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Feature comparison between Direct Link versions
+# Feature comparison between {{site.data.keyword.dl_short}} versions
 {: #dl-comparison-classic}
 
-Review feature support for Direct Link on Classic, Direct Link, and Direct Link Dedicated with MACsec.
+Review feature support for {{site.data.keyword.dl_short}} on Classic, {{site.data.keyword.dl_short}}, and {{site.data.keyword.dl_short}} Dedicated with MACsec, including locations and billing.
 {: shortdesc}
 
 | **Feature** | **Direct Link on Classic** | **Direct Link** | **Direct Link Dedicated with MACsec** |

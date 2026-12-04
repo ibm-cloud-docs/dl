@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-13"
+lastupdated: "2026-12-04"
 
 keywords: direct link, macsec, dedicated
 
@@ -12,10 +12,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Rotating CAKs for Direct Link Dedicated with MACsec
+# Rotating CAKs for {{site.data.keyword.dl_short}} Dedicated with MACsec
 {: #macsec-cak-rotation}
 
-Rotating keys regularly helps you meet industry standards and cryptographic best practices.
+Learn how to rotate the primary and fallback connectivity association keys (CAKs) for {{site.data.keyword.dl_short}} Dedicated with MACsec to meet industry standards.
 {: shortdesc}
 
 

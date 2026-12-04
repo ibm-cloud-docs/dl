@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2024
-lastupdated: "2024-07-18"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords: troubleshooting, direct link
 
@@ -12,12 +12,12 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# The connection is down after scheduled Direct Link maintenance. What can be done?
+# Why is my connection down after scheduled {{site.data.keyword.dl_short}} maintenance?
 {: #troubleshoot-connection-down-after-scheduled-maintenance}
 {: troubleshoot}
 {: support}
 
-Experiencing no connectivity after scheduled maintenance on the direct link.
+After scheduled maintenance, your direct link has no connectivity, possibly because of an Address Resolution Protocol (ARP) cache or BGP issue.
 {: shortdesc}
 
 My connection is down.

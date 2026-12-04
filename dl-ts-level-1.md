@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2024
-lastupdated: "2024-07-16"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,12 +12,12 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# How do I troubleshoot a Direct Link Dedicated connection during activation?
+# Why is my {{site.data.keyword.dl_short}} Dedicated connection not activating?
 {: #troubleshoot-level-1}
 {: troubleshoot}
 {: support}
 
-I'm experiencing issues with the activation of my Dedicated connection. What should I do?
+Your {{site.data.keyword.dl_short}} Dedicated connection can't establish end-to-end connectivity during activation because the physical link is down.
 {: shortdesc}
 
 The Direct Link Dedicated connection cannot establish end-to-end connectivity because the physical link is down.

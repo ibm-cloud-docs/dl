@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-02-19"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -17,7 +17,7 @@ subcollection: dl
 {: help}
 {: support}
 
-You can add a virtual connection when you create a direct link, or after the gateway is provisioned.
+Learn how to add classic infrastructure or VPC virtual connections to a direct link gateway when you create it or after the gateway is provisioned.
 {: shortdesc}
 
 **Important:**

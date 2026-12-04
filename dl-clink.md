@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2025
-lastupdated: "2025-10-20"
+  years: 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# CenturyLink Dynamic Connections ordering considerations
+# Ordering {{site.data.keyword.dl_short}} Connect from CenturyLink Dynamic Connections
 {: #clink}
+
+Learn how to request activation and provisioning from CenturyLink Dynamic Connections by placing primary and secondary {{site.data.keyword.dl_short}} Connect orders.
+{: shortdesc}
 
 Follow these steps to request activation and provisioning from CenturyLink Dynamic Connections:
 

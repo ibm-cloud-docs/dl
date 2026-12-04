@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,10 +12,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Activating and deactivating Bidirectional Forwarding Detection (BFD)
+# Activating and deactivating BFD for a direct link
 {: #activate-deactivate-bfd}
 
-You can activate bidirectional forwarding detection (BFD) when you create a {{site.data.keyword.dl_short}} gateway, or after the gateway is provisioned. You can deactivate BFD at any time.
+Learn how to activate or deactivate Bidirectional Forwarding Detection (BFD) for a direct link gateway when you create it or after it is provisioned.
 {: shortdesc}
 
    **WARNING**: Activating and deactivating BFD after the BGP session is established causes BGP session downtime and network disruption until the BGP peer device is configured for the same change.
