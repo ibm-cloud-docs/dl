@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: HA for direct link, DR for direct link, direct link recovery time objective, direct link recovery point objective
 
@@ -12,11 +12,13 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding high availability and disaster recovery for {{site.data.keyword.dl_full_notm}}
+# High availability and disaster recovery for {{site.data.keyword.dl_short}}
 {: #ha-dr-dl}
 
-[High availability](#x2284708){: term} (HA) is the ability for a service to remain operational and accessible in the presence of unexpected failures. [Disaster recovery](#x2113280){: term} (DR) is the process of recovering the service instance to a working state.
+Learn how {{site.data.keyword.dl_short}} supports high availability (HA) and disaster recovery (DR), including architecture, your responsibilities, and recovery time objective (RTO).
 {: shortdesc}
+
+[High availability](#x2284708){: term} (HA) is the ability for a service to remain operational and accessible in the presence of unexpected failures. [Disaster recovery](#x2113280){: term} (DR) is the process of recovering the service instance to a working state.
 
 {{site.data.keyword.cloud}} strongly recommends setting up a secondary, diverse direct link to avoid outages, whether unplanned or scheduled for maintenance. Effective disaster recovery, especially for issues impacting an entire location, requires careful planning and preparation.
 {: attention}

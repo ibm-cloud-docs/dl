@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up Bidirectional Forwarding Detection (BFD)
+# Setting up Bidirectional Forwarding Detection (BFD) for a direct link
 {: #dl-bfd}
+
+Learn how to set up Bidirectional Forwarding Detection (BFD) on a direct link to quickly detect network faults and improve failover detection.
+{: shortdesc}
 
 Bidirectional Forwarding Detection (BFD) quickly detects faults in a network between two routers or switches connected by a link. It provides a single, standardized method for failover detection at any protocol layer over any media. BFD also provides a way for network administrators to detect forwarding-path failures at a uniform rate, rather than the variable rates of different routing protocol hello mechanisms. Network profiling and planning is easier, and reconvergence time is predictable, consistent, and significantly faster.
 

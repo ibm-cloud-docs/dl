@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2025
-lastupdated: "2025-06-17"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,10 +12,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Activity tracking events for {{site.data.keyword.dl_full_notm}}
+# Activity tracking events for {{site.data.keyword.dl_short}}
 {: #at_events}
 
-{{site.data.keyword.cloud_notm}} services, such as {{site.data.keyword.dl_full_notm}}, generate activity tracking events.
+Learn about the activity tracking events that {{site.data.keyword.dl_short}} generates and how to view them by using {{site.data.keyword.logs_full_notm}} and {{site.data.keyword.atracker_full_notm}}.
 {: shortdesc}
 
 Activity tracking events report on activities that change the state of a service in {{site.data.keyword.cloud_notm}}. You can use the events to investigate abnormal activity and critical actions and to comply with regulatory audit requirements.

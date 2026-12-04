@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,10 +12,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Activating, deactivating, and updating VLAN tagging
+# Configuring VLAN tagging for {{site.data.keyword.dl_short}} Dedicated gateways
 {: #activate-vlan-tagging}
 
-You can activate Virtual Local Area Network (VLAN) tagging when you create a Direct Link Dedicated gateway, or after the gateway is provisioned. You can change the configured VLAN, or activate/deactivate VLAN tagging on a gateway at any time.
+Learn how to activate, deactivate, and update Virtual Local Area Network (VLAN) tagging for {{site.data.keyword.dl_short}} Dedicated gateways and how changes affect BGP sessions.
 {: shortdesc}
 
 Only IEEE 802.1q (Dot1Q) VLAN tagging is supported, therefore intermediary networks must use and support the IEEE 802.1Q (Dot1Q) standard.

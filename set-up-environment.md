@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 keywords: api
 
 subcollection: dl
@@ -12,10 +12,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up your API environment
+# Setting up your {{site.data.keyword.dl_short}} API environment
 {: #set-up-environment}
 
-Before you can use the Direct Link API, you must set up your environment.
+Learn how to set up your environment to use the {{site.data.keyword.dl_short}} API, including account prerequisites, an API key, an IAM token, the API endpoint, and the API version.
 {: shortdesc}
 
 ## General prerequisites

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,10 +12,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Activating and deactivating BGP MD5 authentication
+# Activating and deactivating BGP MD5 authentication for a direct link
 {: #enable-disable-md5}
 
-You can activate BGP MD5 authentication when you create a {{site.data.keyword.dl_short}} gateway, or after the gateway is provisioned. You can deactivate MD5 authentication at any time.
+Learn how to activate and deactivate Border Gateway Protocol (BGP) MD5 authentication for a direct link gateway when you create it or after it is provisioned.
 {: shortdesc}
 
 ## Authentication requirements and considerations

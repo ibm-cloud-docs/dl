@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords: direct link, updating
 
@@ -11,13 +11,15 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Updating a direct link
+# Updating the configuration of a direct link
 {: #update-dl-gateway}
 {: help}
 {: support}
 
-You can update a direct link either before or after the gateway moves to the **Provisioned** state. However, a gateway is restricted from editing during **In review**, **Configuring**, and some in-progress states.
+Learn how to update a direct link by using the UI, CLI, or API, either before or after the gateway moves to the Provisioned state.
 {: shortdesc}
+
+You can update a direct link either before or after the gateway moves to the **Provisioned** state. However, a gateway is restricted from editing during **In review**, **Configuring**, and some in-progress states.
 
 ## Updating a direct link in the UI
 {: #update-dl-gateway-ui}

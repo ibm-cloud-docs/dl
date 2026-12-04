@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords: interconnectivity, direct link
 
@@ -12,11 +12,13 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About {{site.data.keyword.dl_full_notm}}
+# About {{site.data.keyword.dl_short}} and private network connectivity
 {: #dl-about}
 
-{{site.data.keyword.dl_full}} provide connectivity from an external source into a customer's {{site.data.keyword.cloud_notm}} private network. {{site.data.keyword.dl_short}} is an alternative to a traditional site-to-site VPN solution, designed for customers that need more consistent, higher-throughput connectivity between a remote network and their {{site.data.keyword.cloud_notm}} environments.
+Learn how {{site.data.keyword.dl_short}} provides a direct, private connection from an external source to your {{site.data.keyword.cloud_notm}} environment with low latency and high throughput.
 {: shortdesc}
+
+{{site.data.keyword.dl_full}} provide connectivity from an external source into a customer's {{site.data.keyword.cloud_notm}} private network. {{site.data.keyword.dl_short}} is an alternative to a traditional site-to-site VPN solution, designed for customers that need more consistent, higher-throughput connectivity between a remote network and their {{site.data.keyword.cloud_notm}} environments.
 
 The {{site.data.keyword.dl_full_notm}} service is a routed, OSI Layer-3 service. It offers a direct connection to the {{site.data.keyword.cloud_notm}} private network backbone, with low latency and speeds up to 10 Gbps.
 

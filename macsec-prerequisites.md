@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-20"
+lastupdated: "2026-12-04"
 
 keywords: direct link, direct link dedicated, macsec
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Prerequisites for the Direct Link Dedicated MACsec feature
+# Prerequisites for the {{site.data.keyword.dl_short}} Dedicated MACsec feature
 {: #macsec-prerequisites}
+
+Learn the prerequisites for enabling and configuring MACsec on {{site.data.keyword.dl_short}} Dedicated, including verifying device readiness and preparing for key exchange.
+{: shortdesc}
 
 Before you can enable and configure MACsec on IBM Cloud Direct Link Dedicated, there are several tasks that need to be completed. These prerequisites ensure that your network is properly prepared for secure communication over a dedicated Ethernet connection.
 

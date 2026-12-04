@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-10-28"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,11 +12,13 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Comparing Layer-2 and Layer-3 connections for {{site.data.keyword.dl_short}}
+# Comparing Layer-2 and Layer-3 connections
 {: #comparing-layer-2-layer-3}
 
-{{site.data.keyword.dl_full}} accepts OSI Layer-2 and Layer-3 partner interconnections from network service providers (NSPs). However, some network service providers offer services for both of these layers on different networks some providers might choose not to interconnect all of their networks into {{site.data.keyword.cloud_notm}}.
+Learn about the differences between Layer-2 and Layer-3 connections for {{site.data.keyword.dl_short}} so that you can choose the best option for your deployment.
 {: shortdesc}
+
+{{site.data.keyword.dl_full}} accepts OSI Layer-2 and Layer-3 partner interconnections from network service providers (NSPs). However, some network service providers offer services for both of these layers on different networks some providers might choose not to interconnect all of their networks into {{site.data.keyword.cloud_notm}}.
 
 When you plan your {{site.data.keyword.dl_short}} deployment, consider the characteristics that are associated with Layer-2 and Layer-3 connections, so you can create a deployment that best suits your needs.
 

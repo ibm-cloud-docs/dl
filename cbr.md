@@ -2,7 +2,7 @@
 
 copyright:
   years:  2023, 2026
-lastupdated: "2026-10-13"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Protecting resources with context-based restrictions
+# Protecting {{site.data.keyword.dl_short}} resources with context-based restrictions
 {: #cbr}
 
-Context-based restrictions give account owners and administrators the ability to define and enforce access restrictions for {{site.data.keyword.cloud}} resources based on the context of access requests. Access to Direct Link resources can be controlled with context-based restrictions and identity and access management policies.
+Learn how to protect {{site.data.keyword.dl_short}} resources by using context-based restrictions together with identity and access management (IAM) policies.
 {: shortdesc}
+
+Context-based restrictions give account owners and administrators the ability to define and enforce access restrictions for {{site.data.keyword.cloud}} resources based on the context of access requests. Access to Direct Link resources can be controlled with context-based restrictions and identity and access management policies.
 
 These restrictions work with traditional IAM policies, which are based on identity, to provide an extra layer of protection. Unlike IAM policies, context-based restrictions don't assign access. Context-based restrictions check that an access request comes from an allowed context that you configure. Since both IAM access and context-based restrictions enforce access, context-based restrictions offer protection even in the face of compromised or mismanaged credentials. For more information, see [What are context-based restrictions](/docs/iam?topic=iam-context-restrictions-whatis).
 

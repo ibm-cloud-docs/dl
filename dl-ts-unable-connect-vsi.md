@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023
-lastupdated: "2023-06-19"
+  years: 2023, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,12 +12,12 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# If my Direct Link is established, why can't I connect to my VPC virtual server instance?
+# Why can't I reach my VPC virtual server instance over a direct link?
 {: #troubleshoot-unable-connect-vsi}
 {: troubleshoot}
 {: support}
 
-My Direct Link is established, but I am still unable to connect to my VPC virtual server instance.
+Your direct link connection is established and the route report shows on-premises and VPC routes, but you can't reach your VPC virtual server instance.
 {: shortdesc}
 
 Because Direct Link BGP is in an established state, on-prem and VPC routes are shown in the route report; however, on-prem customers cannot reach the VPC virtual server instance.

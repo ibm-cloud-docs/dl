@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2025
-lastupdated: "2025-08-07"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# AT&T NetBond for Cloud ordering considerations
+# Ordering {{site.data.keyword.dl_short}} Connect from AT&T NetBond for Cloud
 {: #netbond}
+
+Learn how to request activation and provisioning from AT&T NetBond for Cloud by placing primary and secondary {{site.data.keyword.dl_short}} Connect orders and opening a support case.
+{: shortdesc}
 
 Follow these steps to request activation and provisioning from AT&T NetBond for Cloud:
 

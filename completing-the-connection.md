@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-04"
 
 keywords: direct link, direct link dedicated, connections
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Completing the connection
+# Completing your {{site.data.keyword.dl_short}} Dedicated connection
 {: #complete-connection-dedicated}
+
+Complete your {{site.data.keyword.dl_short}} Dedicated connection by accepting the Letter of Authorization (LOA), uploading the carrier completion notice, and configuring BGP.
+{: shortdesc}
 
 After you submit your {{site.data.keyword.dl_short}} Dedicated order, the {{site.data.keyword.dl_short}} table indicates an **LOA creation in progress** connection status. Click the name of the connection to open its details page. Then, view the **Actions** section to see whether you have any pending actions.
 

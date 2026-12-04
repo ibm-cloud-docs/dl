@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2024
-lastupdated: "2024-07-18"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords:  VRF, direct link, virtual routing and forwarding
 
@@ -12,11 +12,13 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Converting to virtual routing and forwarding
+# Converting to virtual routing and forwarding (VRF) on {{site.data.keyword.cloud_notm}}
 {: #what-happens-during-the-account-conversion-process}
 
-Many {{site.data.keyword.cloud}} customers currently operate with a shared tenancy model on the {{site.data.keyword.cloud_notm}} network. During conversion, your shared tenancy is converted to use a customer VRF, most commonly with a new {{site.data.keyword.dl_short}} subscription.
+Learn how to convert your shared tenancy to a customer virtual routing and forwarding (VRF) instance, and what happens during the conversion process.
 {: shortdesc}
+
+Many {{site.data.keyword.cloud}} customers currently operate with a shared tenancy model on the {{site.data.keyword.cloud_notm}} network. During conversion, your shared tenancy is converted to use a customer VRF, most commonly with a new {{site.data.keyword.dl_short}} subscription.
 
 A "customer VRF" refers to multiple isolation network connectivity. For more information, see [Virtual routing and forwarding on IBM Cloud](/docs/dl?topic=dl-overview-of-virtual-routing-and-forwarding-vrf-on-ibm-cloud).
 {: note}

@@ -3,7 +3,7 @@
 copyright:
   years: 2020, 2026
 
-lastupdated: "2026-10-28"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -13,10 +13,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Related resources
+# Related resources, case studies, and announcements
 {: #related-resources}
 
-These resources are created by {{site.data.keyword.cloud}} and by some IBM Business Partners and customers.
+Find papers, case studies, and announcements about data center connections that {{site.data.keyword.cloud}} and some IBM Business Partners and customers created.
 {: shortdesc}
 
 ## Papers and case studies

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2025
-lastupdated: "2025-06-17"
+  years: 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link, troubleshooting, CAKs
 
@@ -17,8 +17,10 @@ subcollection: dl
 {: troubleshoot}
 {: support}
 
-When setting up MACsec on a Direct Link Dedicated connection, you provide Connectivity Association Keys (CAKs) to secure the link. If there’s an issue with key configuration, the setup might fail.
+After you provide Connectivity Association Keys (CAKs), the MACsec configuration status on your {{site.data.keyword.dl_short}} Dedicated connection shows a `failed` state.
 {: shortdesc}
+
+When setting up MACsec on a Direct Link Dedicated connection, you provide Connectivity Association Keys (CAKs) to secure the link. If there’s an issue with key configuration, the setup might fail.
 
 The Direct Link service attempts to configure the provided CAKs on your direct link. During this process, the MACsec configuration status on your direct link might enter a `failed` state. If the failure is caused by improper key setup, the `status_reasons` shows the code `macsec_cak_failed`, and the CAK responsible for the failure has a `failed` status.
 {: tsSymptoms}

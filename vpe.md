@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-13"
+lastupdated: "2026-12-04"
 
 keywords: vpe for Direct Link, virtual private endpoints for Direct Link, using vpe for vpc with Direct Link, isolation for Direct Link, private network for Direct Link, network isolation in Direct Link, non-public routes for Direct Link, private connection for Direct Link, private connectivity for Direct Link
 
@@ -12,10 +12,10 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using virtual private endpoints for VPC to privately connect to {{site.data.keyword.dl_short}}
+# Connecting privately to {{site.data.keyword.dl_short}} with virtual private endpoints
 {: #vpe-connection}
 
-{{site.data.keyword.cloud}} Virtual Private Endpoints (VPE) for VPC allows you to connect to {{site.data.keyword.dl_short}} from your VPC network by using the IP addresses of your choosing, which is allocated from a subnet within your VPC.
+Learn how to use {{site.data.keyword.cloud_notm}} virtual private endpoints (VPEs) for VPC to connect to {{site.data.keyword.dl_short}} from your VPC by using IP addresses from a subnet that you choose.
 {: shortdesc}
 
 VPEs are virtual IP interfaces that are bound to an endpoint gateway created on a per-service, or service-instance basis (depending on the service operation model). The endpoint gateway is a virtualized function that scales horizontally, is redundant and highly available, and spans all availability zones of your VPC. Endpoint gateways enable communications from virtual server instances within your VPC and {{site.data.keyword.cloud}} service on the private backbone. VPE for VPC gives you the experience of controlling all the private addressing within your cloud. For more information, see [About virtual private endpoint gateways](/docs/vpc?topic=vpc-about-vpe).

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-23"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -13,6 +13,9 @@ subcollection: dl
 
 # Migrating Direct Link MACsec CAKs and MD5 keys from HPCS to Secrets Manager
 {: #hpcs-migration}
+
+Migrate MACsec CAKs and BGP MD5 keys for {{site.data.keyword.dl_short}} from Hyper Protect Crypto Services (HPCS) to Secrets Manager before HPCS support ends on 28 March 2027.
+{: shortdesc}
 
 IBM Cloud Direct Link supports referencing authentication keys stored in IBM Cloud Secrets Manager. Migrating your MACsec Connectivity Association Keys (CAKs) and BGP MD5 authentication keys from Hyper Protect Crypto Services (HPCS) to Secrets Manager enables centralized lifecycle management, controlled access through IAM, and simplified rotation workflows.
 

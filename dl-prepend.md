@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-02-19"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -11,11 +11,13 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Prepending an AS path to influence route priority
+# Prepending an AS path to influence route priority for a direct link
 {: #prepend-as-paths}
 
-In the situation where the same route prefixes are being advertised to IBM Cloud through the BGP session for Direct Link, you can prepend one or more Autonomous System Numbers (ASNs) to the route advertisement. AS prepend makes the AS path longer, and therefore, the route for the prefix is less preferred by the BGP protocol on the IBM Cloud router. If the duplicate route prefixes are received with the same AS path length from different origin routers, IBM Cloud gives preference to the oldest route received. In other words, the first BGP session that advertises a given route prefix receives path preference. 
+Learn how to prepend Autonomous System Numbers (ASNs) to route advertisements to influence route priority for a direct link.
 {: shortdesc}
+
+In the situation where the same route prefixes are being advertised to IBM Cloud through the BGP session for Direct Link, you can prepend one or more Autonomous System Numbers (ASNs) to the route advertisement. AS prepend makes the AS path longer, and therefore, the route for the prefix is less preferred by the BGP protocol on the IBM Cloud router. If the duplicate route prefixes are received with the same AS path length from different origin routers, IBM Cloud gives preference to the oldest route received. In other words, the first BGP session that advertises a given route prefix receives path preference. 
 
 You can create AS prepends and manage your AS prepend configurations after direct link provisioning. You can also view prepended prefixes of other direct links.
 

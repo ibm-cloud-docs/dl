@@ -13,18 +13,27 @@ toc:
   - navgroup:
       id: learn
       topics:
-      - hpcs-eom-eos.md
-      - getting-started.md
-      - about.md
-      - locations.md
+      - topic: hpcs-eom-eos.md
+        navtitle: HPCS end of service for Direct Link keys
+      - topic: getting-started.md
+        navtitle: Getting started with Direct Link
+      - topic: about.md
+        navtitle: About Direct Link
+      - topic: locations.md
+        navtitle: Locations and providers
       - topicgroup:
           label: Deployment considerations
           topics:
-          - diversity-models.md
-          - deployment-transit-gateway.md
-          - alternative-deployments.md
-          - prefix-filtering.md
-          - layer-2-layer-3.md
+          - topic: diversity-models.md
+            navtitle: Diversity and redundancy models
+          - topic: deployment-transit-gateway.md
+            navtitle: Planning your deployment
+          - topic: alternative-deployments.md
+            navtitle: Alternative Connect deployments
+          - topic: prefix-filtering.md
+            navtitle: Filtering routes with Transit Gateway
+          - topic: layer-2-layer-3.md
+            navtitle: Layer-2 and Layer-3 connections
       - topicgroup:
           label: Related links
           topics:
@@ -36,8 +45,10 @@ toc:
               href: /vpc/vpc-getting-started
           - include: ../vpc/private-connectivity-vpe.md
           - include: ../vpc/interconnectivity.md
-      - release_notes.md
-      - migrate-keys-to-secrets-manager.md
+      - topic: release_notes.md
+        navtitle: Release notes
+      - topic: migrate-keys-to-secrets-manager.md
+        navtitle: Migrating keys to Secrets Manager
   - navgroup:
       id: tutorial
       topics:
@@ -51,74 +62,118 @@ toc:
       - topicgroup:
           label: Ordering IBM Cloud Direct Link Dedicated
           topics:
-          - order-nsp.md
-          - macsec-prerequisites.md
-          - completing-the-connection.md
+          - topic: order-nsp.md
+            navtitle: Ordering Direct Link Dedicated
+          - topic: macsec-prerequisites.md
+            navtitle: MACsec prerequisites
+          - topic: completing-the-connection.md
+            navtitle: Completing your Dedicated connection
       - topicgroup:
           label: Ordering IBM Cloud Direct Link Connect
           topics:
-          - order-connect.md
+          - topic: order-connect.md
+            navtitle: Ordering Direct Link Connect
           - topicgroup:
               label: Partner-specific instructions
               topics:
-              - dl-netbond.md
-              - dl-netbond-essentials.md
-              - dl-clink.md
-              - dl-cologix-template.md
-              - dl-console-connect.md
-              - dl-de-cix.md
-              - dl-digital-realty.md
-              - dl-equinix.md
-              - dl-megaport.md
-              - dl-verizon-sci.md
-              - dl-verizon-sci-equinix.md
-              - dl-accepting-provider-enabled-connection.md
-      - iam.md
+              - topic: dl-netbond.md
+                navtitle: AT&T NetBond for Cloud ordering
+              - topic: dl-netbond-essentials.md
+                navtitle: NetBond Essentials ordering
+              - topic: dl-clink.md
+                navtitle: CenturyLink ordering
+              - topic: dl-cologix-template.md
+                navtitle: Cologix ordering
+              - topic: dl-console-connect.md
+                navtitle: Console Connect ordering
+              - topic: dl-de-cix.md
+                navtitle: DE-CIX ordering
+              - topic: dl-digital-realty.md
+                navtitle: Digital Realty ordering
+              - topic: dl-equinix.md
+                navtitle: Equinix connection
+              - topic: dl-megaport.md
+                navtitle: Megaport ordering
+              - topic: dl-verizon-sci.md
+                navtitle: Verizon SCI ordering
+              - topic: dl-verizon-sci-equinix.md
+                navtitle: Verizon SCI with Equinix Fabric ordering
+              - topic: dl-accepting-provider-enabled-connection.md
+                navtitle: Accepting provider-created connections
+      - topic: iam.md
+        navtitle: Managing access with IAM
       - topicgroup:
           label: Managing direct links
           topics:
-          - attaching_connection.md
-          - dl-cross-account-connection.md
-          - dl-as-a-spoke.md
-          - editing_gateway.md
-          - dl-vlan-tagging.md
-          - dl-disable-md5.md
-          - base-64-encryption-keys.md
-          - dl-bfd-activation.md
-          - dl-prepend.md
-          - dl-route-report.md
-          - dl-upgrade-bandwidth.md
-          - viewing-details.md
-          - macsec-rotating-keys.md
+          - topic: attaching_connection.md
+            navtitle: Adding virtual connections
+          - topic: dl-cross-account-connection.md
+            navtitle: Adding a cross-account connection
+          - topic: dl-as-a-spoke.md
+            navtitle: Updating the connection type
+          - topic: editing_gateway.md
+            navtitle: Updating a direct link
+          - topic: dl-vlan-tagging.md
+            navtitle: Configuring VLAN tagging
+          - topic: dl-disable-md5.md
+            navtitle: Activating and deactivating BGP MD5
+          - topic: base-64-encryption-keys.md
+            navtitle: Creating base64-encoded keys
+          - topic: dl-bfd-activation.md
+            navtitle: Activating and deactivating BFD
+          - topic: dl-prepend.md
+            navtitle: Prepending an AS path
+          - topic: dl-route-report.md
+            navtitle: Generating a route report
+          - topic: dl-upgrade-bandwidth.md
+            navtitle: Upgrading Dedicated bandwidth
+          - topic: viewing-details.md
+            navtitle: Viewing direct link details
+          - topic: macsec-rotating-keys.md
+            navtitle: Rotating CAKs for MACsec
       - topicgroup:
           label: Setting up route filters
           topics:
-          - route-filtering.md
-          - route-filtering-configuration.md
-          - route-filtering-examples.md
-          - route-filtering-using-tgw-prefix-filtering.md
-      - dl-md5-authentication.md
-      - dl-bfd.md
-      - dl-delete.md
-      - terraform.md
+          - topic: route-filtering.md
+            navtitle: About route filtering
+          - topic: route-filtering-configuration.md
+            navtitle: Configuring route filters
+          - topic: route-filtering-examples.md
+            navtitle: Route filtering examples
+          - topic: route-filtering-using-tgw-prefix-filtering.md
+            navtitle: Transit Gateway prefix filtering
+      - topic: dl-md5-authentication.md
+        navtitle: Setting up BGP MD5 authentication
+      - topic: dl-bfd.md
+        navtitle: Setting up Bidirectional Forwarding Detection
+      - topic: dl-delete.md
+        navtitle: Deleting a direct link gateway
+      - topic: terraform.md
+        navtitle: Setting up Terraform
       - topicgroup:
           label: Enhancing security
           topics:
-          - data-security.md
-          - cbr.md
+          - topic: data-security.md
+            navtitle: Securing your data
+          - topic: cbr.md
+            navtitle: Context-based restrictions
           - topicgroup:
               label: Privately connecting to Direct Link
               topics:
-              - vpe.md
+              - topic: vpe.md
+                navtitle: Virtual private endpoints for VPC
       - topicgroup:
           label: Observability
           topics:
-          - at_events.md
-          - monitoring.md
+          - topic: at_events.md
+            navtitle: Activity tracking events
+          - topic: monitoring.md
+            navtitle: Monitoring Direct Link
       - topicgroup:
           label: Direct Link hazardous change remediation
           topics:
-          - hcr-enable-service-network-routes.md
+          - topic: hcr-enable-service-network-routes.md
+            navtitle: Advertised service network route changes
   - navgroup:
       id: reference
       topics:
@@ -131,44 +186,71 @@ toc:
           - link:
               label: Direct Link Provider API
               href: https://{DomainName}/docs/apis/direct_link_provider_api
-          - api-change-log.md
-          - set-up-environment.md
+          - topic: api-change-log.md
+            navtitle: API change log
+          - topic: set-up-environment.md
+            navtitle: Setting up your API environment
       - topicgroup:
           label: CLI reference
           topics:
-          - dl-cli-plugin.md
-          - cli-change-log.md
+          - topic: dl-cli-plugin.md
+            navtitle: CLI plug-in reference
+          - topic: cli-change-log.md
+            navtitle: CLI change log
       - link:
           label: Terraform reference
           href: https://registry.terraform.io/providers/IBM-Cloud/ibm/latest/docs/resources/dl_gateway
-      - dl-comparison-classic.md
-      - dl-comparison-locations.md
-      - understanding-latency.md
-      - vrf-on-ibm-cloud.md
-      - vrf-conversion-dl.md
-      - prerequisites.md
-      - completion-notice.md
-      - responsibilities.md
-      - service-dependency.md
-      - ha-dr.md
-      - data-portability.md
-      - external-resources.md
+      - topic: dl-comparison-classic.md
+        navtitle: Feature comparison between versions
+      - topic: dl-comparison-locations.md
+        navtitle: Location comparison between versions
+      - topic: understanding-latency.md
+        navtitle: Understanding latency
+      - topic: vrf-on-ibm-cloud.md
+        navtitle: Virtual routing and forwarding (VRF)
+      - topic: vrf-conversion-dl.md
+        navtitle: Converting to VRF
+      - topic: prerequisites.md
+        navtitle: Prerequisites and requirements
+      - topic: completion-notice.md
+        navtitle: Completion notice example
+      - topic: responsibilities.md
+        navtitle: Your responsibilities
+      - topic: service-dependency.md
+        navtitle: Service dependencies
+      - topic: ha-dr.md
+        navtitle: High availability and disaster recovery
+      - topic: data-portability.md
+        navtitle: Data portability
+      - topic: external-resources.md
+        navtitle: Related resources
   - navgroup:
       id: help
       topics:
-      - known-limitations.md
-      - macsec-guidelines.md
-      - getting-help.md
+      - topic: known-limitations.md
+        navtitle: Known issues and limitations
+      - topic: macsec-guidelines.md
+        navtitle: MACsec guidelines and restrictions
+      - topic: getting-help.md
+        navtitle: Getting help and support
       - topic: faqs.md
         navtitle: FAQ
       - topicgroup:
           label: Troubleshooting
           topics:
-          - maintenance.md
-          - dl-ts-level-1.md
-          - dl-ts-key-configuration-md5.md
-          - dl-ts-not-in-provisioned-state.md
-          - dl-ts-suspended.md
-          - dl-ts-unable-connect-vsi.md
-          - dl-ts-md5-configuration.md
-          - dl-ts-macsec-cak-configuration.md
+          - topic: maintenance.md
+            navtitle: Why is my connection down after scheduled Direct Link maintenance?
+          - topic: dl-ts-level-1.md
+            navtitle: Why is my Direct Link Dedicated connection not activating?
+          - topic: dl-ts-key-configuration-md5.md
+            navtitle: Why isn't the BGP peering session established?
+          - topic: dl-ts-not-in-provisioned-state.md
+            navtitle: Why is my direct link gateway still in `Pending` status?
+          - topic: dl-ts-suspended.md
+            navtitle: Why is my direct link instance suspended?
+          - topic: dl-ts-unable-connect-vsi.md
+            navtitle: Why can't I reach my VPC virtual server instance over a direct link?
+          - topic: dl-ts-md5-configuration.md
+            navtitle: Why is my direct link failing when I configure a BGP MD5 key?
+          - topic: dl-ts-macsec-cak-configuration.md
+            navtitle: Why is my direct link failing when I configure MACsec CAKs?

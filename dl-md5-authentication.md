@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-10-13"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,11 +12,13 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up BGP Message Digest 5 (MD5) authentication keys
+# Setting up BGP MD5 authentication keys for a direct link
 {: #dl-md5}
 
-Border Gateway Protocol (BGP) authentication is an added layer of security that enables routers to share information only if they can verify that they are communicating with a trusted source, based on a key. TCP MD5 authentication between BGP peers verifies each transmitted message sent through the BGP session.
+Learn how to set up Border Gateway Protocol (BGP) Message Digest 5 (MD5) authentication keys to secure the BGP sessions between peers.
 {: shortdesc}
+
+Border Gateway Protocol (BGP) authentication is an added layer of security that enables routers to share information only if they can verify that they are communicating with a trusted source, based on a key. TCP MD5 authentication between BGP peers verifies each transmitted message sent through the BGP session.
 
 ## BGP authentication requirements
 {: #bgp-md5-important-notices}

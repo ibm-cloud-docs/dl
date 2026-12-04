@@ -4,7 +4,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 keywords: case, forum, direct link
 
@@ -14,11 +14,13 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting help and support for Direct Link
+# Getting help and support for {{site.data.keyword.dl_short}}
 {: #help-and-support}
 
-If you experience an issue or have questions when using Direct Link, you can use the following resources before you open a support case.
+Find resources to resolve {{site.data.keyword.dl_short}} issues before you open a support case, including troubleshooting, FAQs, and instructions for creating a support case.
 {: shortdesc}
+
+If you experience an issue or have questions when using Direct Link, you can use the following resources before you open a support case.
 
 * Troubleshoot with {{site.data.keyword.paver_full}}{: external}. {{site.data.keyword.paver}} is an embedded AI operator that understands your account context, creates a resolution plan, and executes changes on your behalf, while always requiring your approval before touching your live environment.
 * Review the [FAQs](/docs/dl?topic=dl-faqs) in the product documentation.

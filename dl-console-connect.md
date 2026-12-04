@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-12-18"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Console Connect ordering considerations
+# Ordering {{site.data.keyword.dl_short}} Connect with Console Connect by PCCW Global
 {: #console-connect-ordering}
+
+Learn how to create a {{site.data.keyword.dl_short}} connection with Console Connect by PCCW Global, and then accept the direct link in the {{site.data.keyword.cloud_notm}} console.
+{: shortdesc}
 
 Follow these steps to create a Direct Link connection with Console Connect by PCCW Global.
 

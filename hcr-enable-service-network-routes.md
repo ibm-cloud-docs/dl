@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024, 2025
-lastupdated: "2025-02-14"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 keywords:
 
 subcollection: dl
@@ -11,8 +11,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Preparing for Direct Link changes to advertised service network routes
+# Preparing for {{site.data.keyword.dl_short}} changes to advertised service network routes
 {: #notification-dl-tgw}
+
+Learn about the change to the service network routes that {{site.data.keyword.dl_short}} advertises and the actions that you can take to avoid failures.
+{: shortdesc}
 
 ## What changed?
 {: #what-changed}

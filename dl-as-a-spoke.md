@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -11,8 +11,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Updating the network connection type
+# Updating the network connection type of a direct link
 {: #virtual-connection-types}
+
+Learn how to update the network connection type of a direct link to connect to classic infrastructure, a VPC, or a transit gateway.
+{: shortdesc}
 
 By default, your direct link is configured to create a direct, private connection between your on-premises network and IBM Cloud deployment. Optionally, you can choose to create
 one or more network connections, either a classic infrastructure or VPC connection. You can also choose to connect your direct link to a transit gateway.

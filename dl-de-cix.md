@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2024
-lastupdated: "2024-07-19"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# DE-CIX ordering considerations
+# Ordering {{site.data.keyword.dl_short}} Connect from DE-CIX
 {: #de-cix}
+
+Learn how to order {{site.data.keyword.dl_short}} Connect from DE-CIX by adding a service in the DE-CIX portal and then continuing in the {{site.data.keyword.cloud_notm}} console.
+{: shortdesc}
 
 Follow these steps to order Direct Link Connect from DE-CIX:
 

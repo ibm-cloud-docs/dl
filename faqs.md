@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-04"
 
 keywords: faqs
 
@@ -15,7 +15,7 @@ subcollection: dl
 # FAQ for {{site.data.keyword.dl_short}}
 {: #faqs}
 
-You can review answers to some frequently asked questions about {{site.data.keyword.dl_full}}.
+Find answers to frequently asked questions about {{site.data.keyword.dl_short}}, including connectivity, technical capabilities, ordering, pricing and billing, and monitoring.
 {: shortdesc}
 
 ## Understanding the service

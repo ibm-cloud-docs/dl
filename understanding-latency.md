@@ -1,7 +1,7 @@
 ---
 copyright:
-  years: 2020, 2025
-lastupdated: "2025-05-25"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -11,15 +11,17 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding latency
+# Understanding and minimizing latency
 {: #understanding-latency}
 
-{{site.data.keyword.cloud}} offers data centers with {{site.data.keyword.dl_short}} capabilities around the globe. Therefore, you can count on minimal latency when you use {{site.data.keyword.dl_short}} to create your Hybrid cloud solution by linking your {{site.data.keyword.cloud_notm}} to your existing infrastructure.
+Learn how network latency affects hybrid cloud solutions, what causes it, and how {{site.data.keyword.dl_short}} provides lower and more predictable latency than the public internet.
 {: shortdesc}
 
-Whether you have an online store or run big data solutions, you never want to hear that slow page loading, or slow data transfer, is keeping you from a sale. Network latency, which is the measurement of how quickly data travels between two connected points on the internet, can cause slowdowns. You can think of it as the amount of time it takes for one packet of data to get from one place to another. 
+{{site.data.keyword.cloud}} offers data centers with {{site.data.keyword.dl_short}} capabilities around the globe. When you use {{site.data.keyword.dl_short}} to link your existing infrastructure to {{site.data.keyword.cloud_notm}} in a hybrid cloud solution, you get minimal latency.
 
-Globally, the internet’s overall latency can vary significantly, depending on variables, such as:
+Whether you have an online store or run big data solutions, you never want to hear that slow page loading, or slow data transfer, is keeping you from a sale. Network latency, which is the measurement of how quickly data travels between two connected points on the internet, can cause slowdowns. Latency is the time that one packet of data takes to travel from one place to another. 
+
+Globally, the internet's overall latency can vary significantly, depending on variables, such as:
 
 * how far the data must travel physically,
 * how many times the data must hop between service providers,

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-06-20"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -12,8 +12,11 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Verizon SCI ordering considerations
+# Ordering {{site.data.keyword.dl_short}} Connect with Verizon SCI
 {: #verizon-sci}
+
+Learn how to create a {{site.data.keyword.dl_short}} connection with Verizon SCI, including the values that you need from Verizon and the steps to order {{site.data.keyword.dl_short}} Connect.
+{: shortdesc}
 
 Follow these steps to create a Direct Link connection with Verizon SCI.
 

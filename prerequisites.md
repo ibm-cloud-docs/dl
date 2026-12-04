@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-14"
+lastupdated: "2026-12-04"
 
 keywords:  direct link prerequisites
 
@@ -12,11 +12,13 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# {{site.data.keyword.dl_short}} prerequisites
+# {{site.data.keyword.dl_short}} prerequisites and requirements
 {: #ibm-cloud-dl-prerequisites}
 
-When you are ready to finalize your {{site.data.keyword.dl_short}} order, you are asked to read and agree to the following prerequisites. You can speak with an {{site.data.keyword.cloud}} Sales specialist at any time about these terms.
+Review the prerequisites that you must read and agree to when you finalize your {{site.data.keyword.dl_short}} order, including fees and network requirements.
 {: shortdesc}
+
+When you are ready to finalize your {{site.data.keyword.dl_short}} order, you are asked to read and agree to the following prerequisites. You can speak with an {{site.data.keyword.cloud}} Sales specialist at any time about these terms.
 
 1. Each {{site.data.keyword.dl_full_notm}} connection requires a unique order. If you require multiple connections, order a {{site.data.keyword.dl_short}} for each connection.
 

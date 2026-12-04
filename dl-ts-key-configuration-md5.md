@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2024
-lastupdated: "2024-06-19"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords: direct link
 
@@ -17,7 +17,7 @@ subcollection: dl
 {: troubleshoot}
 {: support}
 
-My BGP peering session isn't coming up. What should I do?
+The Border Gateway Protocol (BGP) peering session on your direct link can't be established. Verify the peer IPs and MD5 keys on both routers to resolve it.
 {: shortdesc}
 
 The BGP peering session cannot be established.

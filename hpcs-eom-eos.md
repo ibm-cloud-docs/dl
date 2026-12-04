@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-23"
+lastupdated: "2026-12-04"
 
 keywords: HPCS, end of marketing, end of service, MACsec, CAK, BGP MD5, Secrets Manager
 
@@ -15,8 +15,10 @@ subcollection: dl
 # Action required: HPCS end of service for Direct Link keys and migration to Secrets Manager
 {: #hpcs-eom-eos}
 
-IBM Cloud is announcing the End of Marketing (EoM) and End of Service (EoS) for using IBM Cloud Hyper Protect Crypto Services (HPCS) to store MACsec Connectivity Association Keys (CAKs) and Border Gateway Protocol (BGP) Message Digest 5 (MD5) authentication keys with IBM Cloud Direct Link.
+Hyper Protect Crypto Services (HPCS) support for {{site.data.keyword.dl_short}} keys ends on 28 March 2027. Migrate MACsec CAKs and BGP MD5 keys to Secrets Manager before that date.
 {: shortdesc}
+
+IBM Cloud is announcing the End of Marketing (EoM) and End of Service (EoS) for using IBM Cloud Hyper Protect Crypto Services (HPCS) to store MACsec Connectivity Association Keys (CAKs) and Border Gateway Protocol (BGP) Message Digest 5 (MD5) authentication keys with IBM Cloud Direct Link.
 
 Direct Link clients can continue using existing HPCS-backed keys until the Direct Link EoS date of 28 March 2027, which aligns with the overall HPCS EoS date. However, Direct Link no longer allows new MACsec CAKs or BGP MD5 authentication keys to be created by using HPCS after the EoM date of 31 December 2026.
 

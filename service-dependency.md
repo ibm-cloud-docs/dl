@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-10-05"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Service dependency map for IBM Cloud Direct Link Services
+# Understanding service dependencies for {{site.data.keyword.dl_short}}
 {: #service-dependencies}
 
-If a service depends on other {{site.data.keyword.cloud_notm}} services, there can be impacts if any of the dependent services are having issues. The dependency severity indicates the impact to the service when the dependency is down.
+Learn which {{site.data.keyword.cloud_notm}} services {{site.data.keyword.dl_short}} depends on and how the severity of each dependency affects {{site.data.keyword.dl_short}} when the dependency is down.
 {: shortdesc}
+
+If a service depends on other {{site.data.keyword.cloud_notm}} services, there can be impacts if any of the dependent services are having issues. The dependency severity indicates the impact to the service when the dependency is down.
 
 Critical
 :   When the the dependency is down, the service is down.

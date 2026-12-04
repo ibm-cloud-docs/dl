@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-20"
+lastupdated: "2026-12-04"
 
 keywords: direct link, direct link dedicated, macsec
 
@@ -12,12 +12,12 @@ subcollection: dl
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Ordering {{site.data.keyword.dl_full_notm}} Dedicated
+# Ordering {{site.data.keyword.dl_short}} Dedicated
 {: #how-to-order-ibm-cloud-dl-dedicated}
 {: help}
 {: support}
 
-To order {{site.data.keyword.dl_short}} Dedicated, determine the location that connects to IBM Cloud, complete the required {{site.data.keyword.dl_short}} configuration information, then click **Create** to submit your order.
+Learn how to order {{site.data.keyword.dl_short}} Dedicated by determining the location, completing the required configuration information, and submitting your order.
 {: shortdesc}
 
 ## Planning considerations

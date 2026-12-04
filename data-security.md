@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-13"
+lastupdated: "2026-12-04"
 
 keywords: direct link, security
 
@@ -15,8 +15,10 @@ subcollection: dl
 # Securing your data in {{site.data.keyword.dl_short}}
 {: #mng-data}
 
-Direct Link does not store any customer data. IBM does not encrypt data transmitted through a direct link. Where available, data sent between customer devices and the direct link can be encrypted using MACsec. For more information, see [Planning for the Direct Link Dedicated MACsec feature](/docs/dl?topic=dl-dl-planning-considerations#macsec-feature-dedicated).
+Learn how {{site.data.keyword.dl_short}} handles your data, including MACsec encryption options and how configuration data is encrypted and deleted.
 {: shortdesc}
+
+Direct Link does not store any customer data. IBM does not encrypt data transmitted through a direct link. Where available, data sent between customer devices and the direct link can be encrypted using MACsec. For more information, see [Planning for the Direct Link Dedicated MACsec feature](/docs/dl?topic=dl-dl-planning-considerations#macsec-feature-dedicated).
 
 Data about your specific {{site.data.keyword.dl_short}} configuration is encrypted in transit and at rest. Configuration data is deleted upon your request through API or User Interface.
 
