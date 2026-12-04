@@ -62,21 +62,21 @@ These example CLI commands create a context-based restriction rule for Direct Li
 * Creates a report-only rule against all Direct Link Connect service instances in the current account:
 
    ```sh
-   ibmcloud cbr rule-create --description directlink-rule1 --service-name directlink --resource-type connect --zone-id=<zone_id> --enforcement-mode report
+   ibmcloud cbr rule-create --description directlink-rule1 --service-name directlink --resource-type connect --zone-id <zone_id> --enforcement-mode report
    ```
    {: pre}
 
 * Creates a disabled rule against all Direct Link Dedicated service instances in the current account that are in ResourceGroup `x`.
 
    ```sh
-   ibmcloud cbr rule-create --description directlink-rule2 --service-name directlink --resource-type dedicated --resource-attributes "resourceGroupId=<rg_x_id>" --zone-id=<zone_id> --enforcement-mode disabled
+   ibmcloud cbr rule-create --description directlink-rule2 --service-name directlink --resource-type dedicated --resource-attributes "resourceGroupId=<rg_x_id>" --zone-id <zone_id> --enforcement-mode disabled
    ```
    {: pre}
 
 * Creates an enabled rule against the Direct Link Connect service instance in the current account with an ID of `y` in ResourceGroup `x`.
 
    ```sh
-   ibmcloud cbr rule-create --description directlink-rule3 --service-name directlink --resource-type dedicated --resource-attributes "resource=<id_y>,resourceGroupId=<rg_x_id>" --zone-id=<zone_id> --enforcement-mode enabled
+   ibmcloud cbr rule-create --description directlink-rule3 --service-name directlink --resource-type dedicated --resource-attributes "resource=<id_y>,resourceGroupId=<rg_x_id>" --zone-id <zone_id> --enforcement-mode enabled
    ```
    {: pre}
 
