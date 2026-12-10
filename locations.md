@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-08"
 
 keywords: direct link
 
@@ -352,3 +352,52 @@ The following table provides details about the {{site.data.keyword.cloud_notm}} 
 {: class="simple-tab-table"}
 
 [^mumbai1]: Available in the Chennai region.
+
+## Direct Link Dedicated Hosting locations
+{: #dedicated-hosting-locations}
+
+The following table provides details about the {{site.data.keyword.cloud_notm}} data centers where {{site.data.keyword.dl_short}} Dedicated Hosting is available. Choose a tab to see locations for Americas, APAC, and EU.
+
+| IBM Location Code  | Location Type  |  Meet Me Room Operator |  Operator Site Code  |
+|-----------------|----------------|-----------------|-----------------|
+| Dallas 09 | DC |  Digital Realty Service Fabric  | DAL09 |
+| Dallas 12 | DC | Digital Realty Service Fabric | DAL12 |
+| Dallas 13 | DC | CyrusOne | DAL13 |
+| Montreal 1 | DC | Cologix | MTL9 |
+| São Paulo 1 | DC | Ascenty, a Digital Realty Company | SAO01 |
+| San Jose 3  | DC | ODATA | SJC003 |
+| Toronto 5 | DC | Digital Realty Service Fabric | TOR05 |
+| Washington DC 4 | DC | Digital Realty Service Fabric | IAD38 |
+| Washington DC 6 | DC | Raging Wire | VA2 |
+| Washington DC 7 | DC | Sabey | WDC07 |
+{: class="simple-tab-table"}
+{: caption="Direct Link Dedicated Hosting - Americas" caption-side="bottom"}
+{: #simpletabtable11}
+{: tab-title="Americas"}
+{: tab-group="dedicated-hosting-simple"}
+
+| IBM Location Code | Location Type | Meet Me Room Operator| Operator Site Code |
+|-----------------|-----------------|-----------------|--------------------|
+| Osaka 21  | PoP|  Digital Realty Service Fabric | OSA021 |
+| Sydney 4 | DC | Digital Realty Service Fabric | SYD10 |
+| Sydney 5 | DC | Equinix | SY4 |
+| Tokyo 2 | DC | At Tokyo | TOK02 |
+| Tokyo 5 | DC | NTT |  |
+{: caption="Direct Link Dedicated Hosting - APAC" caption-side="bottom"}
+{: #simpletabtable22}
+{: tab-title="APAC"}
+{: tab-group="dedicated-hosting-simple"}
+{: class="simple-tab-table"}
+
+| IBM Location Code | Location Type | Meet Me Room Operator | Operator Site Code |
+|-----------------|-----------------|-----------------|--------------------|
+| Frankfurt 3 | DC  | Equinix |
+| Frankfurt 4 | DC  | NTT | Frankfurt 1 |
+| Frankfurt 5 | DC  | Digital Realty Service Fabric | FRA11 |
+| London 2 | DC | Digital Realty Service Fabric | LHR13 |
+| Madrid 5 | DC  | Digital Realty Service Fabric | MAD05 |
+{: caption="Direct Link Dedicated Hosting - EMEA" caption-side="bottom"}
+{: #simpletabtable33}
+{: tab-title="EU"}
+{: tab-group="dedicated-hosting-simple"}
+{: class="simple-tab-table"}
